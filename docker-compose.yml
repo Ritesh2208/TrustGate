@@ -1,0 +1,11 @@
+
+services:
+  trustgate:
+    image: trustgate:latest
+    container_name: trustgate-app
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./outputs:/app/outputs
+      - ./models:/app/models
+    restart: unless-stopped
